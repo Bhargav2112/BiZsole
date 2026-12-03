@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from 'lucide-react';
+import BusinessGlobe from './BusinessGlobe';
 
 export default function Hero() {
   return (
@@ -61,6 +62,8 @@ export default function Hero() {
           className="absolute top-[60%] left-[8%] w-2 h-2 bg-[#0FB9B1]/50 rounded-full"
         />
       </div>
+
+      <BusinessGlobe />
 
       {/* Grid Pattern Overlay */}
       <div 
